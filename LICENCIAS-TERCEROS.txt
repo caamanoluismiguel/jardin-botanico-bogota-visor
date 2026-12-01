@@ -84,8 +84,14 @@ Calle 63 calcados, puntos de las dos entradas y de la plazoleta medidos y
 superficie del lote clasificada sobre ella por el equipo del visor
 https://datosabiertos.bogota.gov.co/dataset/servicio-web-geografico-ortoimagen-para-la-zona-urbana-de-la-ciudad-de-bogota-d-c-2025
 https://creativecommons.org/licenses/by/4.0/legalcode.es
-La foto no se muestra en el visor ni se publica en este repo: ni recortes, ni
-teselas, ni capturas que la contengan. Solo se publica lo calcado o medido.
+Desde la tanda 1 (diciembre de 2026) el visor 3D muestra la foto solo
+recortada al lote del Jardín, en una capa aparte: datos/foto-lote-2025.jpg,
+con su máscara datos/foto-lote-2025-borde.png y su ficha
+datos/foto-lote-2025.json. Solo color verdadero; el único ajuste es de
+niveles, lineal e igual en las tres bandas (punto negro 8,0 y blanco 160,5,
+percentiles 0,5 y 99,5 dentro del lote). Fuera del lote no se publica foto:
+ni teselas ni otros recortes. Crédito en el visor: «Ortoimagen 2025, IDECA,
+Datos Abiertos Bogotá, CC BY 4.0».
 
 ----
 

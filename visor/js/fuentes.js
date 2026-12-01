@@ -22,7 +22,7 @@ const NO_USADO = [
   ["Conjuntos del Jardín en GBIF con licencia no comercial", "Esta demo deja fuera todo dato con licencia no comercial."],
   ["Observaciones de iNaturalist sin licencia", "Se cuentan y se enlazan, no se copian."],
   ["OpenStreetMap", "Ninguna geometría de OSM entra en los cálculos ni en el mapa."],
-  ["Ortoimagen urbana 2025 de IDECA (CC BY 4.0)", "Era la base prevista. El servicio respondió con error al probarlo, así que el mapa va sin fondo y lo avisa."],
+  ["Ortoimagen urbana 2025 de IDECA (CC BY 4.0)", "El servicio ya responde y la licencia es CC BY 4.0. Se usa para calcar y medir, como el contorno del Tropicario. En el 3D la foto se puede ver recortada al lote, en una capa aparte. El plano dibuja solo formas, sin foto de fondo."],
 ];
 
 const HUECOS = [

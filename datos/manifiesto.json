@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-10",
+ "generado": "2026-12-01",
  "archivos": {
   "accesiones.json": {
    "fuente": [
@@ -18,7 +18,7 @@
     "arquetipos.csv (botánico del equipo, borrador sin revisión humana)"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+788f55cf98cc",
+   "version": "1.0.0+db336d4293a8",
    "sha256": "1a75ecc666615bbe28f087235ad0f2c7b2b5caa3c1c8a1221cc7a65b50ed73e0",
    "bytes": 49459,
    "bytes_gzip": 49459
@@ -28,7 +28,7 @@
     "arquetipos.csv (botánico del equipo)"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+788f55cf98cc",
+   "version": "1.0.0+db336d4293a8",
    "sha256": "f263739a6de03d36eb05474cb47ab46c354211f13a48b3b04a91c1d663f486dd",
    "bytes": 12563,
    "bytes_gzip": 4234
@@ -45,7 +45,7 @@
   },
   "calcos.json": {
    "fuente": [
-    "Orillas, techos, piso duro, plazoleta y eje de la Calle 63 calcados y medidos sobre la Ortoimagen urbana de Bogotá 2025 (SDP, IDECA; CC BY 4.0); la foto no se sirve"
+    "Orillas, techos, piso duro, plazoleta y eje de la Calle 63 calcados y medidos sobre la Ortoimagen urbana de Bogotá 2025 (SDP, IDECA; CC BY 4.0)"
    ],
    "guion": "visor3d/build/calcos.py",
    "version": "1.0.0+d39bc047e72a",
@@ -59,7 +59,7 @@
     "Modelo Digital de Terreno 2025, IDECA, CC BY 4.0"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+788f55cf98cc",
+   "version": "1.0.0+db336d4293a8",
    "sha256": "99b5f07d698e349e6a800cb1635f73168e2b736003db5203092e7a4224f001e6",
    "bytes": 45489,
    "bytes_gzip": 13561
@@ -69,10 +69,10 @@
     "Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 (tal como se publica, regla C, sin los robles: solo conteo)"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+788f55cf98cc",
-   "sha256": "12cee5fdd31789d4aef9ffa1caec6d21a2564039c59e1d5354260b80154ebf52",
-   "bytes": 445721,
-   "bytes_gzip": 89197
+   "version": "1.0.0+db336d4293a8",
+   "sha256": "bb135671ced325377703c1432460eeaaa296562744daa0ac6f6198b23543c32d",
+   "bytes": 465844,
+   "bytes_gzip": 90170
   },
   "cielo.json": {
    "fuente": [
@@ -92,10 +92,10 @@
     "ERA5 mensual 1991 a 2020, Copernicus C3S, CC BY 4.0, DOI 10.24381/cds.f17050d7"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+788f55cf98cc",
-   "sha256": "92ed2944039b07f6156d2ffedcf4e6c3778c6e0d98f47b007f475dedae7283a3",
-   "bytes": 9506,
-   "bytes_gzip": 1989
+   "version": "1.0.0+db336d4293a8",
+   "sha256": "a95bde60b15f23848d864acee206483283bab74caa7a5340b993beb7a4d6c1f2",
+   "bytes": 8930,
+   "bytes_gzip": 1949
   },
   "clima.json": {
    "fuente": [
@@ -103,7 +103,7 @@
     "ERA5 mensual 1991 a 2020, Copernicus C3S, CC BY 4.0, DOI 10.24381/cds.f17050d7"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+788f55cf98cc",
+   "version": "1.0.0+db336d4293a8",
    "sha256": "877e25330cd8421ef4a5e291ab4d75f1329ae108d256149eeaebe2591f3b7df6",
    "bytes": 1710,
    "bytes_gzip": 1039
@@ -128,10 +128,41 @@
     "resumen de visor/datos/base.json"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+788f55cf98cc",
-   "sha256": "7702e73c1799797c72daf1cd3102fea37be2a4c117cfe524c4c2b5efbf4a9dca",
+   "version": "1.0.0+db336d4293a8",
+   "sha256": "6bd51529fd0dd8681f14135b8c21a8a716e6821b8fa92e3fec4f2586858e29a1",
    "bytes": 43557,
-   "bytes_gzip": 14807
+   "bytes_gzip": 14805
+  },
+  "foto-lote-2025-borde.png": {
+   "fuente": [
+    "Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0 (recorte al lote, solo niveles)",
+    "Construcciones y Lotes, Catastro Bogotá (UAECD), CC BY 4.0 (borde del lote)"
+   ],
+   "guion": "visor3d/build/foto_lote.py (se corre aparte, con el .venv)",
+   "version": "1.0.0+41e91e89c15d",
+   "sha256": "105ad5bc6f1674b1f1860f2daf1176efd1117bc4dcb7c599af52f20d76e8fc5b",
+   "bytes": 10709,
+   "bytes_gzip": 8780
+  },
+  "foto-lote-2025.jpg": {
+   "fuente": [
+    "Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0 (recorte al lote, solo niveles)"
+   ],
+   "guion": "visor3d/build/foto_lote.py (se corre aparte, con el .venv)",
+   "version": "1.0.0+41e91e89c15d",
+   "sha256": "299c3b8bde079067f7dbf3b0216766ebf6b1b99b4686e160025d008d6ab80a38",
+   "bytes": 435235,
+   "bytes_gzip": 435235
+  },
+  "foto-lote-2025.json": {
+   "fuente": [
+    "Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0 (recorte al lote, solo niveles)"
+   ],
+   "guion": "visor3d/build/foto_lote.py (se corre aparte, con el .venv)",
+   "version": "1.0.0+41e91e89c15d",
+   "sha256": "ea3b69d3ce29ad1f1aaf4ea38a719470778c621000d83f8d8b98d75066741ccc",
+   "bytes": 522,
+   "bytes_gzip": 399
   },
   "gibs.jpg": {
    "fuente": [
@@ -152,10 +183,10 @@
     "Modelo Digital de Terreno 2025, IDECA, CC BY 4.0"
    ],
    "guion": "visor3d/build/horas_sol.py",
-   "version": "1.0.0+342bef3c15ab",
-   "sha256": "f2df4b63cf63686a8ef8093d9a337aa72d27d1ebb6c8687b96cae02135009d45",
+   "version": "1.0.0+624df55a8264",
+   "sha256": "8fe87fa980d430e2a385f38176aacab3254981a4ae266ec32da825b223fccb2e",
    "bytes": 3169,
-   "bytes_gzip": 1235
+   "bytes_gzip": 1240
   },
   "huellas.bin.gz": {
    "fuente": [
@@ -164,7 +195,7 @@
     "Tropicario: base.json del v0"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+788f55cf98cc",
+   "version": "1.0.0+db336d4293a8",
    "sha256": "0dfef08923c0c5b7e3a3753e25e3d82ddfd0b53106a55f69625acbfe7e51b573",
    "bytes": 41441,
    "bytes_gzip": 41441
@@ -175,9 +206,9 @@
    ],
    "guion": "visor3d/build/licencias.mjs",
    "version": "1.0.0+7116a789e869",
-   "sha256": "a8ac86bc3abf73c024405008680f1e12ddbcd21cdb563acf5ea51ff2986c74ce",
-   "bytes": 14782,
-   "bytes_gzip": 4461
+   "sha256": "5b2bc1bea8d950e68da15e5bac02f5e1672b44b4ae7bc0e6d3d19d43237cdfad",
+   "bytes": 15121,
+   "bytes_gzip": 4587
   },
   "lluvia_hora.json": {
    "fuente": [
@@ -194,10 +225,10 @@
     "Mapa de Referencia, IDECA, CC BY 4.0 (placas domiciliarias y nombres geográficos)"
    ],
    "guion": "visor3d/build/lugar.py",
-   "version": "1.0.0+486411af77af",
-   "sha256": "388ed9a92a70999e07f07adb23ed42c4b1ffe88e9a100ae7ae58ed930a7f33a8",
-   "bytes": 2163,
-   "bytes_gzip": 852
+   "version": "1.0.0+bd3eca2b598f",
+   "sha256": "3c8b4dc2e17e1c20065f54534b297799b4ccee58b8c23d8d94c78e8568e6203e",
+   "bytes": 2094,
+   "bytes_gzip": 843
   },
   "osm/LEEME.txt": {
    "fuente": [
@@ -253,7 +284,7 @@
   },
   "tropicario.json": {
    "fuente": [
-    "Contorno calcado sobre la Ortoimagen urbana de Bogotá 2025 (SDP, SIGLA S.A.S., IDECA; CC BY 4.0); la foto no se sirve",
+    "Contorno calcado sobre la Ortoimagen urbana de Bogotá 2025 (SDP, SIGLA S.A.S., IDECA; CC BY 4.0)",
     "Planos de diseño 2015 en SECOP I, proceso 15-1-134214 (solo cifras)",
     "Modelo Digital de Terreno 2025, IDECA, CC BY 4.0"
    ],

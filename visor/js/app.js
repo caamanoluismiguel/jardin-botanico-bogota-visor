@@ -11,8 +11,6 @@ const CORTES_A = [10, 30, 80, 150];
 const SIN_AMEN = "#ecebe6";
 const COLORES_D = ["#e8eef4", "#bfd1e3", "#8eaecd", "#5a86b2", "#2f5d8c"];
 const CORTES_D = [25, 75, 125, 250];
-// Certeza con los mismos nombres y colores del 3D (visor3d/src/colores.js): con especie y sin especie (NN y Otro juntos).
-const CON_ESPECIE = "#6f9a77", SIN_ESPECIE = "#5f6360", ZONA_NEUTRA = "#c9d1c2";
 // Las tres zonas de la pregunta del sol, con el mismo nombre corto del 3D (CORTO_DEMO).
 const ZONAS_DEMO = { O4: "Rosaleda", M3: "Herbal de la Salud", O1: "Plantas ornamentales" };
 const PREGUNTA_SOL = "Entre la Rosaleda, el Herbal de la Salud y Plantas ornamentales, ¿cuál recibe más sol directo en el año y cuál cambia más entre junio y diciembre?";
@@ -267,7 +265,7 @@ function pintarLente() {
   const nombreBorde = k === "lote" ? "del lote" : "del parque IDRD";
   const ley = document.getElementById("leyenda"), txt = document.getElementById("lente-texto");
   const L = estado.lente;
-  const dosListas = `<p class="detalle">Hay dos listas: el censo de árboles de la ciudad y la colección del Jardín. La colección dice qué planta es cada accesión; el censo dice dónde está cada árbol, pero a muchos les falta la especie.</p>`;
+  const dosListas = `<p class="detalle">Hay dos listas: el censo de árboles de la ciudad y la colección del Jardín. La colección dice qué planta es cada accesión; el censo dice dónde está cada árbol de la ciudad.</p>`;
   if (L === "coleccion") {
     ley.innerHTML = `<p class="detalle">Accesiones de la colección por zona. Cada punto es la ${ROTULO_ZONA} ${marca("zona_punto")}. El número junto al punto es cuántas accesiones tiene, y el color sigue la misma escala.</p>`
       + leyendaEscala(COLORES_N, ["menos de 50", "1.000 o más"]) + filaRayas;
@@ -294,17 +292,6 @@ function pintarLente() {
       <div class="barras" aria-label="Accesiones por categoría">${orden.map((o) => `<div class="b"><span>${o} · ${NOM[o]}</span><span class="pista"><span style="width:${(100 * (cats[o] || 0) / max).toFixed(1)}%;background:${COL[o]}"></span></span><span class="n">${num(cats[o] || 0)}</span></div>`).join("")}</div>
       <p class="detalle">El ${num(100 * c.ne / c.n, 1)} % de la colección (${num(c.ne)}) no tiene categoría (NE). Va con su propio color porque nadie la ha evaluado. EW (${num(c.ew)}) se cuenta aparte de las amenazadas.</p>
       <div class="rayado" role="note"><strong>Escala por verificar</strong>El dato no dice si la categoría es la de la UICN o la de la Resolución 0126 de 2024. Por eso no se compara con otras listas.</div>`;
-  } else if (L === "certeza") {
-    ley.innerHTML = `<p class="detalle"><strong>¿De cuántos árboles se sabe la especie?</strong> Cada punto es un árbol del censo de la ciudad. Los puntos de las zonas de la colección quedan en gris.</p>`
-      + filaLeyenda(CON_ESPECIE, "Con especie") + filaLeyenda(SIN_ESPECIE, "Sin especie: NN (no se identificó) u Otro (no está en la lista)");
-    txt.innerHTML = `<ul class="cifras">
-      <li><span class="que">Árboles del censo dentro ${nombreBorde}</span><span class="valor">${num(cen.n)} ${marca(k === "lote" ? "cen_lote" : "cen_idrd")}</span></li>
-      <li><span class="que">Sin especie (NN y Otro)</span><span class="valor">${num(cen.sin_id)}, ${num(cen.pct_sin_id, 1)} % ${marca(k === "lote" ? "cen_sinid_lote" : "cen_sinid_idrd")}</span></li>
-      <li><span class="que">NN / Otro</span><span class="valor">${num(cen.nn)} / ${num(cen.otro)}</span></li>
-      <li><span class="que">Registros del censo</span><span class="valor">${fecha(cen.fmin)} a ${fecha(cen.fmax)} ${marca("cen_fechas")}</span></li>
-      <li><span class="que">Colección viva</span><span class="valor">una sola fecha: ${fecha(c.fecha_carga)} ${marca("col_fecha")}</span></li></ul>
-      <p class="detalle">El ${num(cen.pct_sin_id, 1)} % de los árboles del censo dentro ${nombreBorde} no tiene nombre de especie. La colección viva sí tiene nombre en cada accesión, pero su fecha es la de carga, así que no dice desde cuándo se sabe.</p>
-      <p class="detalle">No saber la especie de los árboles sin identificar es lo que más ensancha la proyección a 20 años, por poco. <a href="../proyecciones/proyecciones.html">Ver cómo</a></p>${dosListas}`;
   } else if (L === "contexto") {
     const s = r.sectores;
     ley.innerHTML = `<p class="detalle">Árboles del censo por hectárea en los ${num(s.n)} sectores del parque Simón Bolívar (IDRD). El jardín va con borde negro.</p>`
@@ -339,14 +326,8 @@ async function aplicarLente() {
     pinta("circle-color", paso("amen", CORTES_A, COLORES_A, SIN_AMEN));
     pinta("circle-stroke-color", ["case", muchosNE, "#5b5f97", "#ffffff"]);
     pinta("circle-stroke-width", ["case", muchosNE, 2.5, 1.5]);
-  } else if (L === "certeza") pinta("circle-color", ZONA_NEUTRA);
-  else { pinta("circle-color", "#ffffff"); pinta("circle-stroke-color", "#8a8f87"); }
+  } else { pinta("circle-color", "#ffffff"); pinta("circle-stroke-color", "#8a8f87"); }
   pintarRotulos();
-  if (L === "certeza" && !estado.censo) {
-    document.getElementById("ver-censo").checked = true;
-    await activarCenso(true);
-  }
-  pintarColorCenso();
   if (L === "contexto") {
     try {
       const s = await cargar("sectores.json");
@@ -363,8 +344,7 @@ async function aplicarLente() {
 
 function pintarColorCenso() {
   if (!mapa || !mapa.getLayer("censo")) return;
-  mapa.setPaintProperty("censo", "circle-color", estado.lente === "certeza"
-    ? ["match", ["get", "k"], 0, CON_ESPECIE, SIN_ESPECIE] : "#2d6a3e");
+  mapa.setPaintProperty("censo", "circle-color", "#2d6a3e");
 }
 
 // ---------- censo a pedido ----------

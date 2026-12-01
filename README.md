@@ -22,17 +22,17 @@ La pregunta que guía el visor es esta: de cada planta del Jardín, ¿qué se sa
 En el visor 3D:
 
 - El lote del jardín con su relieve, los edificios de Catastro, las zonas de la colección viva y los árboles del censo con la altura que registra el censo.
-- Cuatro lentes: Certeza, Colección, Conservación y Sol, con mes y hora para ver la sombra.
+- Cuatro lentes: Jardín, Sol, Lluvia y Plantas, con mes y hora para ver la sombra.
 - Fichas por zona, accesión y árbol, que también se abren por URL.
 - Algunos árboles no se dibujan para proteger especies sensibles.
 - Desde la v2: las dos entradas (Calle 63 con su plazoleta y Carrera 70), las cúpulas del Tropicario, curvas de nivel, la sombra aclarada según el cielo típico de cada mes (ERA5), el reloj de la lluvia por hora en El Dorado y una capa aparte de OpenStreetMap, apagada por defecto. Los archivos nuevos son `datos/lugar.json`, `datos/tropicario.json`, `datos/curvas.json`, `datos/cielo.json`, `datos/lluvia_hora.json` y la carpeta `datos/osm/`; el detalle está en [DATOS.md](DATOS.md).
 - Desde la v2.1: las orillas de los dos lagos y los dos estanques calcadas a mano (sin el agua de OpenStreetMap), 16 techos que Catastro no tiene, el piso duro, el borde de la plazoleta y una ficha del lote visto desde arriba (copa, pasto, agua, piso, techos, sellado y escorrentía). Los archivos nuevos son `datos/calcos.json` y `datos/superficie.json`.
-- El contorno del Tropicario, los puntos de las entradas y todo lo de `datos/calcos.json` y `datos/superficie.json` se calcaron o midieron sobre la Ortoimagen 2025 de Bogotá, pero la foto no se muestra ni viene en este repo.
+- El contorno del Tropicario, los puntos de las entradas y todo lo de `datos/calcos.json` y `datos/superficie.json` se calcaron o midieron sobre la Ortoimagen 2025 de Bogotá. La foto se puede ver en el 3D solo recortada al lote del Jardín, en una capa aparte que se enciende con «Ver foto 2025» (o con `?foto=1`): `datos/foto-lote-2025.jpg`, su máscara `datos/foto-lote-2025-borde.png` y su ficha `datos/foto-lote-2025.json`. Fuera del lote no hay foto. Crédito: Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0 (de fuente).
 
 En el plano 2D:
 
 - El borde del jardín según el lote catastral, con el parque del IDRD como borde alterno.
-- La colección viva agrupada por zona, con lentes de colección, conservación, certeza y contexto en el parque Simón Bolívar.
+- La colección viva agrupada por zona, con lentes de colección, conservación y contexto en el parque Simón Bolívar.
 - Los árboles del censo del arbolado urbano, bajo pedido.
 - Fichas por accesión, árbol y zona, que también se abren por URL: `?accesion=30967`, `?arbol=10010103000694`, `?zona=E6`.
 - Sol y sombra en 3D con los edificios de Catastro y copas supuestas, y las horas de sol de cada zona en un día que eliges.
