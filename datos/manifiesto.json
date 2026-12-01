@@ -15,23 +15,23 @@
    "fuente": [
     "Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0",
     "Modelo Digital de Terreno 2025, IDECA, CC BY 4.0",
-    "arquetipos.csv (botánico del equipo, borrador sin revisión humana)"
+    "arquetipos.csv (botánico del equipo; todavía no la revisa un botánico)"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+db336d4293a8",
-   "sha256": "1a75ecc666615bbe28f087235ad0f2c7b2b5caa3c1c8a1221cc7a65b50ed73e0",
-   "bytes": 49459,
-   "bytes_gzip": 49459
+   "version": "1.0.0+6010cd9a1e25",
+   "sha256": "eb726b25d3aacb798625c22278db0261a74db4f393623770abf1013797762973",
+   "bytes": 50632,
+   "bytes_gzip": 50632
   },
   "arquetipos-tabla.json": {
    "fuente": [
     "arquetipos.csv (botánico del equipo)"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+db336d4293a8",
-   "sha256": "f263739a6de03d36eb05474cb47ab46c354211f13a48b3b04a91c1d663f486dd",
-   "bytes": 12563,
-   "bytes_gzip": 4234
+   "version": "1.0.0+6010cd9a1e25",
+   "sha256": "98dfb3c5ba407ac87a2e043e3a6b9981416f3db28258a2476c4f912de33246a8",
+   "bytes": 12603,
+   "bytes_gzip": 4247
   },
   "arquetipos.glb.gz": {
    "fuente": [
@@ -59,20 +59,20 @@
     "Modelo Digital de Terreno 2025, IDECA, CC BY 4.0"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+db336d4293a8",
+   "version": "1.0.0+6010cd9a1e25",
    "sha256": "99b5f07d698e349e6a800cb1635f73168e2b736003db5203092e7a4224f001e6",
    "bytes": 45489,
    "bytes_gzip": 13561
   },
   "censo.json": {
    "fuente": [
-    "Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 (tal como se publica, regla C, sin los robles: solo conteo)"
+    "Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 (tal como se publica, regla C, completo: sin quitarle ni ponerle árboles)"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+db336d4293a8",
-   "sha256": "bb135671ced325377703c1432460eeaaa296562744daa0ac6f6198b23543c32d",
-   "bytes": 465844,
-   "bytes_gzip": 90170
+   "version": "1.0.0+6010cd9a1e25",
+   "sha256": "cc8e736370615e082d2931b23b31fd1374a8d11203cf99a377dbf82af4143e64",
+   "bytes": 476562,
+   "bytes_gzip": 92339
   },
   "cielo.json": {
    "fuente": [
@@ -92,10 +92,10 @@
     "ERA5 mensual 1991 a 2020, Copernicus C3S, CC BY 4.0, DOI 10.24381/cds.f17050d7"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+db336d4293a8",
-   "sha256": "a95bde60b15f23848d864acee206483283bab74caa7a5340b993beb7a4d6c1f2",
-   "bytes": 8930,
-   "bytes_gzip": 1949
+   "version": "1.0.0+6010cd9a1e25",
+   "sha256": "32917f8221db2c9a923ad13b7a59e35162392d8cf428172bfef2a6ac36451837",
+   "bytes": 8906,
+   "bytes_gzip": 1924
   },
   "clima.json": {
    "fuente": [
@@ -103,7 +103,7 @@
     "ERA5 mensual 1991 a 2020, Copernicus C3S, CC BY 4.0, DOI 10.24381/cds.f17050d7"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+db336d4293a8",
+   "version": "1.0.0+6010cd9a1e25",
    "sha256": "877e25330cd8421ef4a5e291ab4d75f1329ae108d256149eeaebe2591f3b7df6",
    "bytes": 1710,
    "bytes_gzip": 1039
@@ -128,10 +128,10 @@
     "resumen de visor/datos/base.json"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+db336d4293a8",
-   "sha256": "6bd51529fd0dd8681f14135b8c21a8a716e6821b8fa92e3fec4f2586858e29a1",
-   "bytes": 43557,
-   "bytes_gzip": 14805
+   "version": "1.0.0+6010cd9a1e25",
+   "sha256": "c9ff7eae24ae870d2810985c4fffe6ad6c2b4a39635dd94d4ee82c6927fbea10",
+   "bytes": 43540,
+   "bytes_gzip": 14795
   },
   "foto-lote-2025-borde.png": {
    "fuente": [
@@ -195,7 +195,7 @@
     "Tropicario: base.json del v0"
    ],
    "guion": "visor3d/build/columnas.py",
-   "version": "1.0.0+db336d4293a8",
+   "version": "1.0.0+6010cd9a1e25",
    "sha256": "0dfef08923c0c5b7e3a3753e25e3d82ddfd0b53106a55f69625acbfe7e51b573",
    "bytes": 41441,
    "bytes_gzip": 41441
@@ -206,9 +206,9 @@
    ],
    "guion": "visor3d/build/licencias.mjs",
    "version": "1.0.0+7116a789e869",
-   "sha256": "a29cc5cb166bf568e7eb5d0aa177bd11e3cae4e8ce834d8f56a7c876cfb9b7e2",
-   "bytes": 15062,
-   "bytes_gzip": 4583
+   "sha256": "59cc43549ea599f17b392b922d6036583ddd93e47b521976eac6c5f63efd7f0a",
+   "bytes": 15073,
+   "bytes_gzip": 4587
   },
   "lluvia_hora.json": {
    "fuente": [

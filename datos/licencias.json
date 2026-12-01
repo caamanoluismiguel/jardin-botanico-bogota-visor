@@ -241,8 +241,8 @@
    "enlace": "visor/build/arquetipos.csv",
    "licencia": "Todos los derechos reservados, como el código del visor (ver LICENSE)",
    "licencia_texto": "LICENSE",
-   "atribucion": "Tabla de tipos de árbol y formas por guion, visor 3D del jardín (borrador sin revisión humana)",
-   "uso": "Tipo de árbol por nombre común (arquetipos.csv, borrador sin revisión humana) y las formas geométricas de cada tipo.",
+   "atribucion": "Tabla de tipos de árbol y formas por guion, visor 3D del jardín (todavía no la revisa un botánico)",
+   "uso": "Tipo de árbol por nombre común (arquetipos.csv, que todavía no revisa un botánico) y las formas geométricas de cada tipo.",
    "archivos": [
     "arquetipos-tabla.json",
     "arquetipos.glb.gz",

@@ -374,7 +374,7 @@ export async function activarCenso(on) {
   pintarColorCenso();
   if (on) {
     const cen = estado.base.resumen.censo;
-    est.innerHTML = `Encendido: ${num(censoGeo.features.length)} árboles dibujados alrededor del jardín; dentro del borde, ${num(dibujadosBorde[estado.borde])} dibujados de ${num(cen.por_borde[estado.borde].n)} en el censo ${marca("cen_dibujados_plano")}. Algunos árboles no se dibujan para proteger especies sensibles, y los robles, especie amenazada, solo se cuentan. Censo de árboles de la ciudad, actualizado en el portal de datos el ${fecha(cen.ficha_modificada)} ${marca("cen_ficha")}. Toca un árbol para ver su ficha.`;
+    est.innerHTML = `Encendido: ${num(censoGeo.features.length)} árboles dibujados alrededor del jardín; dentro del borde, ${num(dibujadosBorde[estado.borde])} dibujados de ${num(cen.por_borde[estado.borde].n)} en el censo ${marca("cen_dibujados_plano")}. Mostramos su censo como el Jardín lo publica, sin quitarle ni ponerle árboles. Lo que el Jardín guarda sin punto, su colección amenazada, aquí tampoco lo tiene. Censo de árboles de la ciudad, actualizado en el portal de datos el ${fecha(cen.ficha_modificada)} ${marca("cen_ficha")}. Toca un árbol para ver su ficha.`;
   } else est.textContent = "Apagado. Enciéndelo para ver cada árbol y abrir su ficha.";
 }
 

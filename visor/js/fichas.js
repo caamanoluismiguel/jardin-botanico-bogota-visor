@@ -70,6 +70,8 @@ export async function abrirZona(z) {
     <li><span class="que">Fecha del dato</span><span class="valor">${fecha(p.fmax)} ${marca("col_fecha")}</span></li></ul>
     <div class="barras" aria-label="Accesiones por categoría">${orden.map((o) => `<div class="b"><span>${o}</span><span class="pista"><span style="width:${(100 * cats[o] / max).toFixed(1)}%;background:${COL[o]}"></span></span><span class="n">${num(cats[o])}</span></div>`).join("")}</div>
     <p class="detalle">${p.r != null ? `En el mapa, el punto es la ubicación aproximada de la zona; el dato no trae su borde ${marca("zona_punto")}. Va en la mediana de las ${num(p.nvis)} plantas que se pueden mostrar y no usa ninguna planta amenazada.` : "Esta zona tiene menos de 3 plantas que se pueden mostrar, así que no lleva punto en el mapa."}</p>`;
+  const trop = estado.base?.resumen?.coleccion?.tropicario;
+  if (p.trop && trop) html += `<p class="detalle">Es una de las zonas del Tropicario. En las ${trop.zonas === 7 ? "siete" : num(trop.zonas)} zonas del Tropicario hay ${num(trop.n)} registros de ${num(trop.nombres)} nombres ${marca("col_trop")}.</p>`;
   if (p.trop) html += rayado("Interior del Tropicario", "No hay datos abiertos de temperatura, humedad ni luz dentro del Tropicario. Lo que se sabe es la huella del edificio en Catastro.");
   html += `${p.r != null ? `<button class="boton secundario" id="zona-ver">Ver la zona en el mapa</button>` : ""}
     <h3>Accesiones de la zona</h3><div id="zona-lista" class="cargando">Bajando la lista…</div>
@@ -141,7 +143,7 @@ export async function abrirArbol(cod) {
   try { d = await cargar("censo.json"); } catch (e) { return mostrar("Árbol", "No se pudo abrir", `<p>${esc(e.message)}</p>`); }
   if (!cidx) { cidx = new Map(); d.cols.c.forEach((c, i) => cidx.set(c, i)); }
   const i = cidx.get(String(cod));
-  if (i === undefined) return mostrar("Árbol del censo", "No encontrado", `<p>No hay un árbol con el código ${esc(cod)} en el recorte del censo alrededor del jardín. Algunos árboles no se dibujan para proteger especies sensibles, y los robles, especie amenazada, solo se cuentan.</p>`);
+  if (i === undefined) return mostrar("Árbol del censo", "No encontrado", `<p>No hay un árbol con el código ${esc(cod)} en el recorte del censo alrededor del jardín.</p>`);
   ponerParam("arbol", cod);
   window.__resaltarZona?.(null);
   const ll = d.cols.x[i] === null ? null : [d.origen[0] + d.cols.x[i] * d.escala, d.origen[1] + d.cols.y[i] * d.escala];
@@ -156,7 +158,7 @@ export async function abrirArbol(cod) {
     ${fila("Altura registrada", (h === null ? "sin dato" : `${num(h / 10, 1)} m`) + " " + marca("altura_censo"))}
     ${fila("Fecha del registro", fechaDias(d.cols.f[i]) + " " + marca("arbol_fecha") + "<br><small>Es la última actualización de este árbol en el censo. No hay histórico abierto de cambios.</small>")}
     ${fila("Dentro de", dentroTexto(d.cols.b[i]) + " " + marca("dentro"))}
-    ${ll ? "" : fila("Ubicación", "No se muestra. Algunos árboles no se dibujan para proteger especies sensibles.")}
+    ${ll ? "" : fila("Ubicación", "El censo no trae su punto.")}
   </dl>
   <h3>Lo que falta por saber</h3>
   ${rayado("Copa medida", "El censo abierto trae la altura, no el diámetro de la copa. En la vista 3D la copa es un supuesto.")}
@@ -166,11 +168,6 @@ export async function abrirArbol(cod) {
 }
 
 // ---------- búsqueda ----------
-const ROBLE = /^(robl(e|es)?|quercus( h[a-z]*)?)$/;
-// Los robles van solo como conteo (regla SOLO_CONTEO de visor/build/regla_sensibles.py): el buscador lo dice.
-function notaRoble(sc) {
-  return `<li class="detalle">Los robles (Quercus humboldtii) son una especie amenazada: no se dibujan ni se buscan uno a uno, solo se cuentan${sc ? `. En el lote hay ${num(sc.lote)}, ${num(sc.lote_15m)} de ellos de 15 m o más` : ""}.</li>`;
-}
 export async function buscar(q) {
   const ul = document.getElementById("resultados");
   q = (q || "").trim();
@@ -180,19 +177,13 @@ export async function buscar(q) {
   try { I = await accesiones(); } catch (e) { ul.innerHTML = `<li>${esc(e.message)}</li>`; return; }
   const { d, porId, normal } = I;
   const res = [];
-  let nota = "";
   if (/^\d+$/.test(q)) {
     for (const [id, filas] of porId) { if (id.startsWith(q)) res.push(filas[0]); if (res.length >= 12) break; }
   } else {
     const n = q.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
     for (let i = 0; i < d.cols.id.length && res.length < 12; i++) if (normal[d.cols.e[i]].includes(n)) res.push(i);
-    if (ROBLE.test(n)) {
-      let sc = null;
-      try { sc = (await cargar("censo.json")).solo_conteo?.[0] || null; } catch { /* la nota sin cifras */ }
-      nota = notaRoble(sc);
-    }
   }
-  ul.innerHTML = nota + (res.length || nota ? res.map((i) => `<li><button data-acc="${esc(d.cols.id[i])}"><em>${esc(d.especies[d.cols.e[i]])}</em><br><small>Accesión ${esc(d.cols.id[i])} · zona ${esc(d.zonas[d.cols.z[i]] || d.cols.z[i])}</small></button></li>`).join("")
+  ul.innerHTML = (res.length ? res.map((i) => `<li><button data-acc="${esc(d.cols.id[i])}"><em>${esc(d.especies[d.cols.e[i]])}</em><br><small>Accesión ${esc(d.cols.id[i])} · zona ${esc(d.zonas[d.cols.z[i]] || d.cols.z[i])}</small></button></li>`).join("")
     : `<li class="detalle">Nada con «${esc(q)}» en la colección viva.</li>`);
   ul.querySelectorAll("[data-acc]").forEach((b) => b.addEventListener("click", () => abrirAccesion(b.dataset.acc)));
 }

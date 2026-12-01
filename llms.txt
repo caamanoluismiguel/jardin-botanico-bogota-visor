@@ -2,7 +2,7 @@
 
 > Demo independiente con datos abiertos sobre el Jardín Botánico José Celestino Mutis de Bogotá. No es el sitio oficial del Jardín ni está avalada por él. Pregunta central: ¿Qué hay en el Jardín Botánico y qué hace por Bogotá?
 
-Cada cifra lleva su marca entre paréntesis: medido, de fuente, inferido o supuesto. Fecha de los datos: 1 de diciembre de 2026. Armado: 1 de diciembre de 2026. Versión 1.0.0, commit f5d46a1.
+Cada cifra lleva su marca entre paréntesis: medido, de fuente, inferido o supuesto. Fecha de los datos: 1 de diciembre de 2026. Armado: 1 de diciembre de 2026. Versión 1.0.0, commit 850d015.
 
 ## Lo que el Jardín hace hoy por Bogotá
 
@@ -100,7 +100,9 @@ Sin árboles nuevos que tomen el relevo, en 20 años se perdería entre el 20 y 
 
 ## Lo que no mostramos y por qué
 
-Las especies amenazadas solo se cuentan; nunca se dice dónde están. La colección viva tiene 1.947 (medido) registros en categoría CR, EN o VU y 21 en EW. En el censo del lote hay 172 (medido) robles, especie amenazada, y 73 (medido) de ellos tienen 15 m o más. Se cuentan y no se dibujan.
+Las especies amenazadas de la colección viva solo se cuentan; nunca se dice dónde están. La colección viva tiene 1.947 (medido) registros en categoría CR, EN o VU y 21 en EW. 
+
+El censo de la ciudad se muestra como el Jardín lo publica, sin quitarle ni ponerle árboles: los 9.013 del lote se dibujan todos. Lo que el Jardín guarda sin punto, su colección amenazada, aquí tampoco lo tiene. El árbol de muestra del pulmón es un roble; en el censo del lote hay 172 (medido) robles y 73 (medido) de ellos tienen 15 m o más.
 
 La ortoimagen 2025 de la ciudad se usó para calcar orillas, techos y piso. La foto misma se ve solo dentro del lote, en una capa que se enciende aparte.
 
@@ -120,7 +122,7 @@ Supuesto: lo pusimos nosotros porque falta el dato.
 
 ## Todas las cifras del visor
 
-Tabla completa de cifras.json, preparada el 10 de noviembre de 2026.
+Tabla completa de cifras.json, preparada el 1 de diciembre de 2026.
 
 | Cifra | Valor | Marca | Fuente |
 |---|---|---|---|
@@ -131,6 +133,7 @@ Tabla completa de cifras.json, preparada el 10 de noviembre de 2026.
 | Nombres de planta distintos | 2.328 | medido | Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Familias | 202 | medido | Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Zonas de accesión con plantas | 53 | medido | Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
+| Registros de la colección en las zonas del Tropicario | 1.375 registros de 807 nombres en 7 zonas | medido | Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Fecha de carga de la colección | 31 jul 2026 | de fuente | Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Accesiones amenazadas (CR, EN, VU) | 1.947 | medido | Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Accesiones no evaluadas (NE) | 7.608 | medido | Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
@@ -139,7 +142,7 @@ Tabla completa de cifras.json, preparada el 10 de noviembre de 2026.
 | Accesiones dentro del IDRD 10-291 | 15.554 | medido | Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Árboles del censo dentro del lote | 9.013 | medido | Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Árboles del censo dentro del IDRD 10-291 | 9.005 | medido | Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
-| Árboles del censo dibujados en el plano dentro del lote | 7.802 de 9.013 | medido | Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
+| Árboles del censo dibujados en el plano dentro del lote | 9.013 de 9.013 | medido | Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Altura media del censo, IDRD | 7,05 m | medido | Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Fechas de los registros del censo, IDRD | 25 may 2007 a 29 nov 2024 | de fuente | Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
 | Árboles del censo en toda Bogotá | 1.477.608 | de fuente | Censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 |
@@ -166,7 +169,7 @@ Tabla completa de cifras.json, preparada el 10 de noviembre de 2026.
 | Censo del arbolado, registros del lote | 25 de mayo de 2007 a 29 de noviembre de 2024 |
 | Corrida de los caminos | 8 de noviembre de 2026 (v2) |
 | Esta página se armó | 1 de diciembre de 2026 |
-| Versión | 1.0.0, commit f5d46a1 |
+| Versión | 1.0.0, commit 850d015 |
 
 ## Páginas
 
