@@ -93,9 +93,9 @@
    ],
    "guion": "visor3d/build/columnas.py",
    "version": "1.0.0+6010cd9a1e25",
-   "sha256": "32917f8221db2c9a923ad13b7a59e35162392d8cf428172bfef2a6ac36451837",
-   "bytes": 8906,
-   "bytes_gzip": 1924
+   "sha256": "250f8495986c24422bba640e9880f68da97c578c2b6583341643f4e51922a7c1",
+   "bytes": 9338,
+   "bytes_gzip": 2011
   },
   "clima.json": {
    "fuente": [
@@ -129,9 +129,9 @@
    ],
    "guion": "visor3d/build/columnas.py",
    "version": "1.0.0+6010cd9a1e25",
-   "sha256": "c9ff7eae24ae870d2810985c4fffe6ad6c2b4a39635dd94d4ee82c6927fbea10",
-   "bytes": 43540,
-   "bytes_gzip": 14795
+   "sha256": "0fb6ba1ba3b63f7e10ce343bdeccfdceb54598ac0a2dc1bebb4da7494c569449",
+   "bytes": 43588,
+   "bytes_gzip": 14811
   },
   "foto-lote-2025-borde.png": {
    "fuente": [
@@ -206,9 +206,9 @@
    ],
    "guion": "visor3d/build/licencias.mjs",
    "version": "1.0.0+7116a789e869",
-   "sha256": "59cc43549ea599f17b392b922d6036583ddd93e47b521976eac6c5f63efd7f0a",
-   "bytes": 15073,
-   "bytes_gzip": 4587
+   "sha256": "b4e94941d4029839229d8e2fb68c6ad063e143ecc89d6315ed9123f9ec53019b",
+   "bytes": 17307,
+   "bytes_gzip": 5149
   },
   "lluvia_hora.json": {
    "fuente": [
@@ -229,6 +229,19 @@
    "sha256": "23269b00354b78feb6cab0cddedaacf81837b446632c307e45fe5c3f2ca640ac",
    "bytes": 2038,
    "bytes_gzip": 825
+  },
+  "montana.json": {
+   "fuente": [
+    "Colecciones vivas, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá, CC BY 4.0 (solo conteos por franja de altitud, sin puntos)",
+    "Catálogo de Plantas y Líquenes de Colombia v1.3, Universidad Nacional, CC BY 4.0",
+    "WCVP, Kew, CC BY (sinonimia)",
+    "Res. 0126 de 2024, MinAmbiente, CC0 (solo para no usar amenazadas de ejemplo)"
+   ],
+   "guion": "visor3d/build/montana-publica.mjs",
+   "version": "1.0.0+489ff4c548db",
+   "sha256": "5ebcb16659c53c2c74242ec0e8292672be5b751ddb58876ce7deef5253242f3f",
+   "bytes": 2773,
+   "bytes_gzip": 914
   },
   "osm/LEEME.txt": {
    "fuente": [
@@ -289,10 +302,10 @@
     "Modelo Digital de Terreno 2025, IDECA, CC BY 4.0"
    ],
    "guion": "visor3d/build/tropicario.py",
-   "version": "1.0.0+8a172463e009",
-   "sha256": "40d9268e2ac30aec82f37b81258f599bd422d2efbd3fcef220a3ab91c1031a31",
-   "bytes": 8911,
-   "bytes_gzip": 3155
+   "version": "1.0.0+91eed70d24a7",
+   "sha256": "67143e6b678bda33fed478a71499f655898c775da98d39337f81c359160ad17e",
+   "bytes": 8930,
+   "bytes_gzip": 3163
   }
  }
 }
