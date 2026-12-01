@@ -24,7 +24,7 @@ En el visor 3D:
 - El lote del jardín con su relieve, los edificios de Catastro, las zonas de la colección viva y los árboles del censo con la altura que registra el censo.
 - Cuatro lentes: Jardín, Sol, Lluvia y Plantas, con mes y hora para ver la sombra.
 - Fichas por zona, accesión y árbol, que también se abren por URL.
-- Algunos árboles no se dibujan para proteger especies sensibles.
+- Se dibujan todos los árboles del censo del lote, tal como el Jardín lo publica. Las accesiones amenazadas de la colección viva no tienen punto.
 - Desde la v2: las dos entradas (Calle 63 con su plazoleta y Carrera 70), las cúpulas del Tropicario, curvas de nivel, la sombra aclarada según el cielo típico de cada mes (ERA5), el reloj de la lluvia por hora en El Dorado y una capa aparte de OpenStreetMap, apagada por defecto. Los archivos nuevos son `datos/lugar.json`, `datos/tropicario.json`, `datos/curvas.json`, `datos/cielo.json`, `datos/lluvia_hora.json` y la carpeta `datos/osm/`; el detalle está en [DATOS.md](DATOS.md).
 - Desde la v2.1: las orillas de los dos lagos y los dos estanques calcadas a mano (sin el agua de OpenStreetMap), 16 techos que Catastro no tiene, el piso duro, el borde de la plazoleta y una ficha del lote visto desde arriba (copa, pasto, agua, piso, techos, sellado y escorrentía). Los archivos nuevos son `datos/calcos.json` y `datos/superficie.json`.
 - El contorno del Tropicario, los puntos de las entradas y todo lo de `datos/calcos.json` y `datos/superficie.json` se calcaron o midieron sobre la Ortoimagen 2025 de Bogotá. La foto se puede ver en el 3D solo recortada al lote del Jardín, en una capa aparte que se enciende con «Ver foto 2025» (o con `?foto=1`): `datos/foto-lote-2025.jpg`, su máscara `datos/foto-lote-2025-borde.png` y su ficha `datos/foto-lote-2025.json`. Fuera del lote no hay foto. Crédito: Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0 (de fuente).
@@ -75,7 +75,7 @@ Las fuentes cambian: la colección y el censo se actualizan cada año, el METAR 
 La colección publica la categoría de amenaza de cada accesión. Para no señalar dónde está una planta amenazada:
 
 - Las accesiones CR, EN, VU y EW salen sin coordenada y solo se cuentan por zona.
-- Algunos árboles del censo no se dibujan y algunas accesiones salen sin punto, para proteger especies sensibles. El visor solo dice cuántos árboles dibuja de los que trae el censo.
+- Los árboles del censo se dibujan todos, sin quitar ni agregar ninguno y sin resaltar especies amenazadas.
 - Cada zona se dibuja como un círculo de ubicación aproximada, nunca encima de una planta reconocible.
 - Antes de publicar, una comprobación recorre todo lo que sirve el visor y debe dar 0 coincidencias.
 
