@@ -8,7 +8,7 @@ var e={bajaD2:{"0.5":{p10_p50_p90:[11.8,18,27],min_max:[7.5,35]},"1.0":{p10_p50_
     <div class="mini">
       <h3>Carbono guardado en los árboles del Jardín <span class="marca inferido">inferido</span></h3>
       <p class="nota">Toneladas de CO₂, con el Jardín entero. A 40 años: entre ${D(e.carbono[0][20])} y ${D(e.carbono[4][20])} en 8 de cada 10 futuros probados.</p>
-      <p class="nota" id="mas-otra-corrida">Hoy arranca entre ${D(e.carbono[0][0])} y ${D(e.carbono[4][0])}, no en las unas 5.000 de arriba (entre unas 4.000 y 6.500), porque es otra corrida que deja fuera las palmas. Cabe dentro de ese rango.</p>
+      <p class="nota" id="mas-otra-corrida">Aquí el punto de partida va de ${D(e.carbono[0][0])} a ${D(e.carbono[4][0])}. Es otra corrida, sin las palmas, y cabe dentro del rango de arriba.</p>
       <div class="lienzo-mini" id="mini-carbono" role="img" aria-label="Abanico del carbono guardado de hoy a 40 años"></div>
     </div>
     <div class="mini">
