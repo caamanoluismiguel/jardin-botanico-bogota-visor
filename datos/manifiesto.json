@@ -45,13 +45,13 @@
   },
   "calcos.json": {
    "fuente": [
-    "Orillas, techos, piso duro, plazoleta y eje de la Calle 63 calcados y medidos sobre la Ortoimagen urbana de Bogotá 2025 (SDP, IDECA; CC BY 4.0)"
+    "Orillas, techos, piso duro, plazoleta y eje de la Calle 63 calcados y medidos sobre la Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0"
    ],
    "guion": "visor3d/build/calcos.py",
-   "version": "1.0.0+d39bc047e72a",
-   "sha256": "ef5ef8fccc7547b6e1b0541b862bf083eb51c4e5b31ce4b6c9c00530c683c3e6",
-   "bytes": 23778,
-   "bytes_gzip": 8254
+   "version": "1.0.0+804d6d2fe6d6",
+   "sha256": "a429b08a011aa8c5aed9c957fb325a56f8bd81cba620cd2366fde0f11abf70d0",
+   "bytes": 23791,
+   "bytes_gzip": 8266
   },
   "calzadas.json": {
    "fuente": [
@@ -206,9 +206,9 @@
    ],
    "guion": "visor3d/build/licencias.mjs",
    "version": "1.0.0+7116a789e869",
-   "sha256": "5b2bc1bea8d950e68da15e5bac02f5e1672b44b4ae7bc0e6d3d19d43237cdfad",
-   "bytes": 15121,
-   "bytes_gzip": 4587
+   "sha256": "a29cc5cb166bf568e7eb5d0aa177bd11e3cae4e8ce834d8f56a7c876cfb9b7e2",
+   "bytes": 15062,
+   "bytes_gzip": 4583
   },
   "lluvia_hora.json": {
    "fuente": [
@@ -225,10 +225,10 @@
     "Mapa de Referencia, IDECA, CC BY 4.0 (placas domiciliarias y nombres geográficos)"
    ],
    "guion": "visor3d/build/lugar.py",
-   "version": "1.0.0+bd3eca2b598f",
-   "sha256": "3c8b4dc2e17e1c20065f54534b297799b4ccee58b8c23d8d94c78e8568e6203e",
-   "bytes": 2094,
-   "bytes_gzip": 843
+   "version": "1.0.0+42f269cc975d",
+   "sha256": "23269b00354b78feb6cab0cddedaacf81837b446632c307e45fe5c3f2ca640ac",
+   "bytes": 2038,
+   "bytes_gzip": 825
   },
   "osm/LEEME.txt": {
    "fuente": [
@@ -262,15 +262,15 @@
   },
   "superficie.json": {
    "fuente": [
-    "Superficie del lote medida sobre la Ortoimagen urbana de Bogotá 2025 (SDP, IDECA; CC BY 4.0)",
+    "Superficie del lote medida sobre la Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0",
     "Lote y construcciones de Catastro Bogotá (IDECA)",
     "CHIRPS v3 (CC BY 4.0)"
    ],
    "guion": "visor3d/build/calcos.py",
-   "version": "1.0.0+d39bc047e72a",
-   "sha256": "042e5749c72279847318702bff97b7bb9b0734e9fee31c43967d3a0cbd685eb6",
-   "bytes": 2442,
-   "bytes_gzip": 1093
+   "version": "1.0.0+804d6d2fe6d6",
+   "sha256": "3c16b5670d0efa84b81ac6ae50c5072a64d570acc2ce658d66ce4b9420c9e835",
+   "bytes": 2455,
+   "bytes_gzip": 1100
   },
   "terreno.glb.gz": {
    "fuente": [
@@ -284,15 +284,15 @@
   },
   "tropicario.json": {
    "fuente": [
-    "Contorno calcado sobre la Ortoimagen urbana de Bogotá 2025 (SDP, SIGLA S.A.S., IDECA; CC BY 4.0)",
+    "Contorno calcado sobre la Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0",
     "Planos de diseño 2015 en SECOP I, proceso 15-1-134214 (solo cifras)",
     "Modelo Digital de Terreno 2025, IDECA, CC BY 4.0"
    ],
    "guion": "visor3d/build/tropicario.py",
-   "version": "1.0.0+f2ce55ba3a03",
-   "sha256": "4f462dd69c14a42bba513105f75d2983e46a16f22bab02992171993c0a1a0f82",
-   "bytes": 8925,
-   "bytes_gzip": 3171
+   "version": "1.0.0+8a172463e009",
+   "sha256": "40d9268e2ac30aec82f37b81258f599bd422d2efbd3fcef220a3ab91c1031a31",
+   "bytes": 8911,
+   "bytes_gzip": 3155
   }
  }
 }

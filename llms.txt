@@ -2,7 +2,7 @@
 
 > Demo independiente con datos abiertos sobre el Jardín Botánico José Celestino Mutis de Bogotá. No es el sitio oficial del Jardín ni está avalada por él. Pregunta central: ¿Qué hay en el Jardín Botánico y qué hace por Bogotá?
 
-Cada cifra lleva su marca entre paréntesis: medido, de fuente, inferido o supuesto. Fecha de los datos: 1 de diciembre de 2026. Armado: 1 de diciembre de 2026. Versión 1.0.0, commit 4a1bd63.
+Cada cifra lleva su marca entre paréntesis: medido, de fuente, inferido o supuesto. Fecha de los datos: 1 de diciembre de 2026. Armado: 1 de diciembre de 2026. Versión 1.0.0, commit f5d46a1.
 
 ## Lo que el Jardín hace hoy por Bogotá
 
@@ -10,7 +10,7 @@ El Jardín no solo cuida su predio de la calle 63. También siembra y cuida árb
 
 En 2025 el Jardín hizo mantenimiento a cerca de 500.000 (de fuente) árboles en Bogotá y plantó 6.007 (de fuente) árboles y arbustos nuevos. El informe da 495.364, 501.529 y 505.438 árboles mantenidos en distintas secciones; por eso decimos cerca de 500.000. Fuente: [Jardín Botánico de Bogotá, informe de indicadores PMR 2025](https://jbb.gov.co/documentos/planeacion/2026/marzo/Informe_Indicadores_PMR_2025.pdf), 30 de marzo de 2026.
 
-La ciudad tiene unos 1,54 millones (de fuente) de árboles en espacio público y, según la Alcaldía, el Jardín lidera su siembra y su mantenimiento. Fuente: [Alcaldía de Bogotá](https://bogota.gov.co/mi-ciudad/ambiente/el-jardin-botanico-lidera-la-arborizacion-y-mantenimiento-en-bogota), 30 de enero de 2025. La copia abierta del censo del arbolado urbano, que publica el Jardín, trae 1.477.608 (de fuente) árboles.
+El censo del arbolado urbano de la ciudad, que lleva el Jardín, tenía 1.477.608 (de fuente) árboles el 1 de diciembre de 2026. Fuente: censo del arbolado urbano, Jardín Botánico José Celestino Mutis, Datos Abiertos Bogotá. Según la Alcaldía, el Jardín lidera la siembra y el mantenimiento del arbolado de Bogotá (de fuente). Fuente: [Alcaldía de Bogotá](https://bogota.gov.co/mi-ciudad/ambiente/el-jardin-botanico-lidera-la-arborizacion-y-mantenimiento-en-bogota), 30 de enero de 2025.
 
 Lo fundó el padre Enrique Pérez Arbeláez en 1955 (de fuente). Fuente: [Alcaldía de Bogotá](https://bogota.gov.co/mi-ciudad/ambiente/el-jardin-botanico-de-bogota-jose-celestino-mutis-celebro-sus-70-anos), 7 de agosto de 2025.
 
@@ -166,7 +166,7 @@ Tabla completa de cifras.json, preparada el 10 de noviembre de 2026.
 | Censo del arbolado, registros del lote | 25 de mayo de 2007 a 29 de noviembre de 2024 |
 | Corrida de los caminos | 8 de noviembre de 2026 (v2) |
 | Esta página se armó | 1 de diciembre de 2026 |
-| Versión | 1.0.0, commit 4a1bd63 |
+| Versión | 1.0.0, commit f5d46a1 |
 
 ## Páginas
 

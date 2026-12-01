@@ -7,10 +7,10 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#f7f6f2">
 <title>Jardín Botánico en 3D · demo con datos abiertos</title>
-  <script type="module" crossorigin src="./assets/index-C1U4q40h.js"></script>
+  <script type="module" crossorigin src="./assets/index-D25CFzDi.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DK3Fl9T5.js">
-  <link rel="modulepreload" crossorigin href="./assets/marcas-C1keFyat.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-pDBKFtbG.css">
+  <link rel="modulepreload" crossorigin href="./assets/marcas-yxik4woS.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CXk40J8Y.css">
 <link rel="alternate" type="text/markdown" href="llms.txt">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://caamanoluismiguel.github.io/jardin-botanico-bogota-visor/","url":"https://caamanoluismiguel.github.io/jardin-botanico-bogota-visor/","name":"Jardín Botánico de Bogotá en 3D, demo con datos abiertos","inLanguage":"es-CO","description":"Qué hace hoy el Jardín Botánico de Bogotá por la ciudad y qué hay en él: en 2025 cuidó cerca de 500.000 árboles en Bogotá y plantó 6.007 árboles y arbustos; su colección viva tiene 15.575 registros y el censo mide 9.013 árboles en su lote. Demo independiente con datos abiertos.","dateModified":"2026-12-01","license":"https://github.com/caamanoluismiguel/jardin-botanico-bogota-visor/blob/main/LICENSE","about":{"@type":"Place","name":"Jardín Botánico José Celestino Mutis","address":"Bogotá, Colombia"},"relatedLink":["https://caamanoluismiguel.github.io/jardin-botanico-bogota-visor/resumen.html","https://caamanoluismiguel.github.io/jardin-botanico-bogota-visor/llms.txt","https://caamanoluismiguel.github.io/jardin-botanico-bogota-visor/proyecciones/proyecciones.html"]},{"@type":"Dataset","name":"Cifras del visor del Jardín Botánico de Bogotá","inLanguage":"es-CO","description":"Lo que el Jardín hace hoy por Bogotá y lo que hay en él, con cifras marcadas como medido, de fuente, inferido o supuesto, calculadas sobre datos abiertos de terceros. Fecha de los datos: 2026-12-01.","url":"https://caamanoluismiguel.github.io/jardin-botanico-bogota-visor/resumen.html","dateModified":"2026-12-01","isAccessibleForFree":true,"license":["https://creativecommons.org/licenses/by/4.0/legalcode.es","https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=56882","https://mesonet.agron.iastate.edu/disclaimer.php","https://nasa-gibs.github.io/gibs-api-docs/","https://www.inaturalist.org/pages/terms","https://gml.noaa.gov/grad/solcalc/calcdetails.html","https://opendatacommons.org/licenses/odbl/1-0/"],"usageInfo":"https://github.com/caamanoluismiguel/jardin-botanico-bogota-visor/blob/main/DATOS.md","distribution":[{"@type":"DataDownload","encodingFormat":"text/markdown","contentUrl":"https://caamanoluismiguel.github.io/jardin-botanico-bogota-visor/llms.txt"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://caamanoluismiguel.github.io/jardin-botanico-bogota-visor/datos/cifras.json"}]}]}</script>
 </head>
@@ -65,7 +65,25 @@
     <p id="chip-sombra" class="chip-sombra" hidden></p>
     <div id="escala" class="escala-mapa" aria-hidden="true"><span class="barra-escala"></span><span class="texto-escala"></span></div>
     <p id="aviso-osm" class="aviso-osm" hidden>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Colaboradores de OpenStreetMap</a>, ODbL</p>
-    <p id="credito" class="credito"><span class="credito-orto" id="credito-orto">Calcado y medido sobre la Ortoimagen 2025 de la Secretaría Distrital de Planeación, publicada por IDECA en Datos Abiertos Bogotá, CC BY 4.0.</span> <button id="btn-foto" class="enlace-credito boton-foto" aria-pressed="false">Ver foto 2025</button> <button id="btn-creditos" class="enlace-credito" aria-label="Fuentes y créditos: datos abiertos con licencia CC BY 4.0">CC BY 4.0</button></p>
+    <p id="credito" class="credito"><span class="credito-orto" id="credito-orto">Calcado y medido sobre la Ortoimagen 2025, IDECA, Datos Abiertos Bogotá, CC BY 4.0.</span> <button id="btn-foto" class="enlace-credito boton-foto" aria-pressed="false">Ver foto 2025</button> <button id="btn-creditos" class="enlace-credito" aria-label="Fuentes y créditos: datos abiertos con licencia CC BY 4.0">CC BY 4.0</button></p>
+    <!-- modo sala (?sala, tanda 2): caja del código de árbol (tecla B) y tarjeta de teclas (tecla ?) -->
+    <form id="sala-codigo" class="sala-codigo" aria-label="Ir a un árbol por su código" hidden>
+      <label for="sala-campo">Código del árbol en el censo</label>
+      <div class="sala-fila"><input id="sala-campo" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" enterkeyhint="go" placeholder="Ej.: 10010101002494"><button type="submit" class="boton-barra principal">Ir</button><button type="button" id="sala-cerrar" class="boton-barra" aria-label="Cerrar">Esc</button></div>
+      <p id="sala-mensaje" class="sala-mensaje" role="status"></p>
+    </form>
+    <section id="teclas" class="teclas" aria-labelledby="teclas-titulo" hidden>
+      <h2 id="teclas-titulo">Teclas</h2>
+      <dl>
+        <div><dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></dt><dd>Jardín, Sol, Lluvia, Plantas</dd></div>
+        <div><dt><kbd>F</kbd></dt><dd>Foto 2025</dd></div>
+        <div><dt><kbd>B</kbd></dt><dd>Ir a un árbol por su código</dd></div>
+        <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Hora del sol</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Cerrar</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>Estas teclas</dd></div>
+      </dl>
+      <button type="button" id="teclas-cerrar" class="boton-barra">Cerrar</button>
+    </section>
   </section>
 
   <div id="sol-controles" class="sol-controles" hidden>
