@@ -1,0 +1,1 @@
+import{n as e,t}from"./meshopt_decoder.module-CoVmx_Zf.js";import{s as n}from"./index-CMuJ3slf.js";var r=new e().setMeshoptDecoder(t);async function i(e,t){let i=await n(e,t);return r.parseAsync(i.buffer.slice(i.byteOffset,i.byteOffset+i.byteLength),``)}export{i as t};

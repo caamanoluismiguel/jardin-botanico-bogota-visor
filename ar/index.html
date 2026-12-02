@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>El Tropicario en tu mesa</title>
+  <script type="module" crossorigin src="../assets/ar-DMqlGHSR.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/rolldown-runtime-DK3Fl9T5.js">
+  <link rel="modulepreload" crossorigin href="../assets/three.core-BF58tRDi.js">
+  <link rel="modulepreload" crossorigin href="../assets/three.module-CGXCr2Sv.js">
+  <link rel="modulepreload" crossorigin href="../assets/BufferGeometryUtils-DKoDtYIl.js">
+  <link rel="modulepreload" crossorigin href="../assets/meshopt_decoder.module-CoVmx_Zf.js">
+  <link rel="modulepreload" crossorigin href="../assets/OrbitControls-Ci6dVc8o.js">
+  <link rel="modulepreload" crossorigin href="../assets/sol-lKDNw0Ga.js">
+  <link rel="stylesheet" crossorigin href="../assets/ar-DgVfRWfp.css">
+</head>
+<body>
+<!-- Tanda 6: realidad aumentada sin tarjeta. Chrome en Android abre la cámara con WebXR; el iPhone abre el USDZ en
+     Quick Look; en cualquier otro equipo se ve sin cámara. Nada de esto baja con la primera vista del visor. -->
+<div id="error" class="error" role="alert" tabindex="-1" hidden></div>
+
+<main id="inicio" class="inicio">
+  <a class="volver" href="../index.html">Volver al visor</a>
+  <h1>El Tropicario en tu mesa</h1>
+  <p>Las cúpulas del Tropicario y los árboles del censo que las rodean, sobre una base con la foto aérea, a escala 1:300 fija. El sol es el del 9 de diciembre y corre de la mañana a la tarde.</p>
+
+  <div id="en-app" class="aviso" hidden>
+    <p><strong>Ábrelo en Chrome.</strong> El navegador de esta aplicación no abre la cámara para esto.</p>
+    <p><a id="abrir-chrome" class="boton" href="#">Abrir en Chrome</a> <button id="copiar" class="boton secundario" type="button">Copiar el enlace</button></p>
+    <p id="copiado" class="nota" hidden>Enlace copiado. Pégalo en Chrome.</p>
+  </div>
+
+  <section id="android" class="paso" hidden>
+    <h2>Antes de abrir la cámara</h2>
+    <ul>
+      <li>Busca una mesa despejada, mate y con algo de textura. Si es lisa o brillante, pon encima una hoja con textura.</li>
+      <li>El teléfono te va a pedir permiso para la cámara. La imagen se queda en el teléfono: esta página no la guarda ni la envía.</li>
+      <li>Mueve el teléfono despacio sobre la mesa hasta ver el cuadro verde y toca «Poner en la mesa».</li>
+    </ul>
+    <button id="abrir-camara" class="boton" type="button">Abrir la cámara</button>
+  </section>
+
+  <section id="iphone" class="paso" hidden>
+    <h2>En iPhone</h2>
+    <p>Se abre en Quick Look con la luz de tu teléfono. No trae el sol del 9 de diciembre ni la sombra calculada, ni los botones de la versión de Android.</p>
+    <p id="ql-hueco"></p>
+  </section>
+
+  <section class="paso">
+    <h2 id="titulo-sin-camara">Sin cámara</h2>
+    <p id="nota-sin-camara">Mira la misma maqueta en la pantalla, con el sol y los botones.</p>
+    <button id="ver-sin-camara" class="boton secundario" type="button">Ver sin cámara</button>
+  </section>
+
+  <details class="procedencia-inicio">
+    <summary>De dónde sale cada cosa</summary>
+    <ul class="lista-proc"></ul>
+  </details>
+</main>
+
+<div id="escena" class="escena" hidden>
+  <div id="lienzo" class="lienzo"></div>
+  <!-- Capa sobre la cámara (DOM overlay en Android) o sobre el modo sin cámara -->
+  <div id="capa" class="capa">
+    <div class="franja">
+      <p class="hora"><span id="hora">9 dic, 6:40</span> <span class="marca supuesto">cielo despejado supuesto</span></p>
+      <p id="aviso-escena" class="aviso-escena" hidden></p>
+      <details class="procedencia">
+        <summary>De dónde sale cada cosa</summary>
+        <ul class="lista-proc"></ul>
+      </details>
+    </div>
+    <p id="ayuda" class="ayuda" hidden></p>
+    <div class="mandos">
+      <button id="poner" class="boton" type="button" disabled>Poner en la mesa</button>
+      <button id="grandes" class="boton secundario" type="button" aria-pressed="false" hidden>Sin los grandes</button>
+      <button id="montana" class="boton secundario" type="button" aria-pressed="false" hidden>La montaña</button>
+      <button id="correr" class="boton secundario" type="button" hidden>Correr el día</button>
+      <button id="salir" class="boton secundario" type="button">Salir</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
